@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="Tramas Perceptuales: visualización interactiva de cómo seguridad, luminosidad, transitabilidad y actividad urbana participan en la elección o rechazo de recorridos urbanos."
+  >
+
+  <title>
+    Tramas Perceptuales
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+</head>
+
+
+<body class="visualization-page">
+
+  <div class="site-viewport" id="site-viewport">
+    <div class="site-track">
+
+      <section class="entry-panel" id="inicio">
+
+        <!-- =========================================================
+            01. HERO
+        ========================================================== -->
+
+        <section class="landing">
+
+            <!-- Visual generativo -->
+            <div
+              class="landing__visual"
+              id="hero-visual"
+              aria-hidden="true"
+            ></div>
+
+
+            <!-- Contenido principal -->
+            <div class="landing__content">
+
+
+              <p class="landing__eyebrow">
+                Visualización interactiva · Diseño de Servicios
+              </p>
+
+
+              <h1 class="landing__title">
+
+                Tramas
+                <span>Perceptuales</span>
+
+              </h1>
+
+
+              <p class="landing__question">
+                ¿Cómo influyen las percepciones del entorno
+                en la decisión de recorrer o evitar una calle?
+              </p>
+
+              <a
+                class="landing__cta"
+                href="#exploracion"
+                data-enter-visualization
+              >
+                <span>Explorar visualización</span>
+
+                <span
+                  class="landing__cta-arrow"
+                  aria-hidden="true"
+                >
+                  →
+                </span>
+              </a>
+
+
+            </div>
+
+
+            <!-- Identidad de variables -->
+
+            <div
+              class="landing__variables"
+              aria-hidden="true"
+            >
+
+              <span class="landing-variable landing-variable--seguridad">
+                Seguridad
+              </span>
+
+              <span class="landing-variable landing-variable--luminosidad">
+                Luminosidad
+              </span>
+
+              <span class="landing-variable landing-variable--transitabilidad">
+                Transitabilidad
+              </span>
+
+              <span class="landing-variable landing-variable--actividad">
+                Actividad
+              </span>
+
+            </div>
+
+        </section>
+
+        <!-- =========================================================
+            02. BAJADA / CONTEXTO BREVE
+        ========================================================== -->
+
+        <section class="project-intro" id="contexto">
+
+            <div class="project-intro__inner">
+
+              <div class="project-intro__heading">
+                <p class="project-intro__eyebrow">
+                  Del registro físico al espacio digital
+                </p>
+
+                <h2 id="contexto-title">
+                  Cada ficha registra una percepción del recorrido.
+                </h2>
+              </div>
+
+
+              <div class="project-intro__content">
+                <p>
+                  Las fichas registran cómo distintas personas valoran las calles
+                  desde la <strong>seguridad</strong>, <strong>luminosidad</strong>,
+                  <strong>transitabilidad</strong> y <strong>actividad urbana</strong>.
+                  Al reorganizar estos datos, cada calle comienza a adquirir una
+                  configuración perceptual propia.
+                </p>
+              </div>
+
+
+              <div class="project-intro__data">
+
+                <div class="intro-data">
+                  <span class="intro-data__number">4</span>
+                  <span class="intro-data__label">calles</span>
+                </div>
+
+                <div class="intro-data">
+                  <span class="intro-data__number">4</span>
+                  <span class="intro-data__label">variables</span>
+                </div>
+
+                <div class="intro-data">
+                  <span class="intro-data__symbol">+ / −</span>
+                  <span class="intro-data__label">valoración</span>
+                </div>
+
+              </div>
+
+              <a
+                class="project-intro__about"
+                href="about.html">
+
+                <span>
+                  Acerca del proyecto
+                </span>
+
+                <span aria-hidden="true">
+                  ↗
+                </span>
+              </a>
+
+            </div>
+
+        </section>
+      
+      </section>
+
+      <!-- =========================================================
+          03. EXPERIENCIA DE VISUALIZACIÓN
+      ========================================================== -->
+
+      <section class="visualization-shell" id="exploracion">
+
+        <!-- =====================================================
+            NAVEGACIÓN FLOTANTE
+        ====================================================== -->
+
+        <header class="viz-toolbar">
+
+          <a
+            class="viz-toolbar__home"
+            href="#inicio"
+            data-return-home
+            aria-label="Volver al inicio"
+          >
+            <span class="viz-toolbar__home-arrow" aria-hidden="true">←</span>
+
+            <span class="viz-toolbar__home-text">
+              <strong>Tramas Perceptuales</strong>
+              <small>Volver al inicio</small>
+            </span>
+          </a>
+
+
+          <a
+            class="viz-toolbar__about"
+            href="about.html"
+          >
+            <span>Acerca del proyecto</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+
+        </header>
+
+
+        <!-- =====================================================
+            ECOSISTEMA DE VISUALIZACIÓN
+        ====================================================== -->
+
+        <main class="visualization-ecosystem">
+
+          <section
+            class="radial-visual"
+            id="perceptual-scene"
+            tabindex="0"
+            aria-labelledby="visualization-title"
+            aria-label="Visualización interactiva de percepciones urbanas"
+          >
+
+            <canvas
+              class="radial-visual__canvas"
+              aria-hidden="true"
+            ></canvas>
+
+
+            <!-- =================================================
+                IDENTIDAD / PREGUNTA
+            ================================================== -->
+
+            <div class="visualization-heading">
+
+              <p class="visualization-heading__eyebrow">
+                Exploración perceptual
+              </p>
+
+              <h1
+                class="visualization-heading__title"
+                id="visualization-title"
+              >
+                ¿Cómo se configura la percepción colectiva del recorrido?
+              </h1>
+
+            </div>
+
+
+            <!-- =================================================
+                MODOS DE LECTURA
+            ================================================== -->
+
+            <div class="radial-controls">
+
+              <div
+                class="radial-controls__row radial-controls__views"
+                aria-label="Modo de lectura"
+              >
+
+                <button
+                  type="button"
+                  class="is-active"
+                  data-radial-view="field"
+                  aria-pressed="true"
+                >
+                  Campo perceptual
+                </button>
+
+                <button
+                  type="button"
+                  data-radial-view="rings"
+                  aria-pressed="false"
+                >
+                  Secuencia temporal
+                </button>
+
+                <button
+                  type="button"
+                  data-radial-view="pulse"
+                  aria-pressed="false"
+                >
+                  Relaciones
+                </button>
+
+              </div>
+
+
+              <!-- =================================================
+                  FILTROS
+              ================================================== -->
+
+              <div class="radial-controls__row radial-controls__filters">
+
+                <div class="visual-control">
+
+                  <label for="city-select">
+                    Territorio
+                  </label>
+
+                  <select
+                    id="city-select"
+                    name="city"
+                  >
+                    <option value="valparaiso">
+                      Valparaíso
+                    </option>
+
+                    <option value="buenosAires">
+                      Buenos Aires
+                    </option>
+                  </select>
+
+                </div>
+
+
+                <div class="visual-control">
+
+                  <label for="street-select">
+                    Recorrido
+                  </label>
+
+                  <select
+                    id="street-select"
+                    name="street"
+                  >
+                    <option value="general">
+                      General · acumulado
+                    </option>
+                  </select>
+
+                </div>
+
+
+                <div class="visual-control visual-control--valuation">
+
+                  <span class="visual-control__label">
+                    Valoración
+                  </span>
+
+                  <div
+                    class="view-switch"
+                    aria-label="Tipo de valoración"
+                  >
+
+                    <button
+                      type="button"
+                      class="is-active"
+                      data-view="combined"
+                      aria-pressed="true"
+                    >
+                      Completa
+                    </button>
+
+                    <button
+                      type="button"
+                      data-view="positive"
+                      aria-pressed="false"
+                    >
+                      Positiva
+                    </button>
+
+                    <button
+                      type="button"
+                      data-view="negative"
+                      aria-pressed="false"
+                    >
+                      Negativa
+                    </button>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <!-- =================================================
+                IDENTIDAD DEL CONJUNTO ACTIVO
+            ================================================== -->
+
+            <div
+              class="radial-visual__identity"
+              aria-live="polite"
+            >
+
+              <p id="current-city">
+                Valparaíso
+              </p>
+
+              <h2 id="current-street">
+                General · acumulado
+              </h2>
+
+            </div>
+
+
+            <!-- =================================================
+                VARIABLES
+            ================================================== -->
+
+            <div
+              class="viz-legend"
+              aria-label="Variables perceptuales"
+            >
+
+              <button
+                type="button"
+                class="viz-legend__item"
+                data-variable="seguridad"
+                aria-pressed="false"
+              >
+                <i
+                  class="viz-legend__dot viz-legend__dot--seguridad"
+                  aria-hidden="true"
+                ></i>
+
+                Seguridad
+              </button>
+
+
+              <button
+                type="button"
+                class="viz-legend__item"
+                data-variable="luminosidad"
+                aria-pressed="false"
+              >
+                <i
+                  class="viz-legend__dot viz-legend__dot--luminosidad"
+                  aria-hidden="true"
+                ></i>
+
+                Luminosidad
+              </button>
+
+
+              <button
+                type="button"
+                class="viz-legend__item"
+                data-variable="transitabilidad"
+                aria-pressed="false"
+              >
+                <i
+                  class="viz-legend__dot viz-legend__dot--transitabilidad"
+                  aria-hidden="true"
+                ></i>
+
+                Transitabilidad
+              </button>
+
+
+              <button
+                type="button"
+                class="viz-legend__item"
+                data-variable="actividad"
+                aria-pressed="false"
+              >
+                <i
+                  class="viz-legend__dot viz-legend__dot--actividad"
+                  aria-hidden="true"
+                ></i>
+
+                Actividad urbana
+              </button>
+
+            </div>
+
+
+            <!-- =================================================
+                INFORMACIÓN DINÁMICA
+            ================================================== -->
+
+            <div
+              class="radial-tooltip"
+              role="status"
+              aria-live="polite"
+            ></div>
+
+
+            <div class="general-reading">
+
+              <p
+                class="general-reading__description"
+                id="street-description"
+              >
+                Explora el acumulado perceptual de Valparaíso.
+              </p>
+
+
+              <div class="general-reading__totals">
+
+                <div>
+                  <span>Positivas</span>
+                  <strong id="positive-total">—</strong>
+                </div>
+
+                <div>
+                  <span>Negativas</span>
+                  <strong id="negative-total">—</strong>
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <!-- =================================================
+                NAVEGACIÓN DEL CAMPO
+            ================================================== -->
+
+            <div
+              class="visualization-navigation"
+              aria-label="Controles de navegación de la visualización"
+            >
+
+              <div
+                class="visualization-navigation__instructions"
+                aria-hidden="true"
+              >
+                <span>
+                  Scroll · Zoom
+                </span>
+
+                <span>
+                  Arrastrar · Mover
+                </span>
+              </div>
+
+
+              <button
+                type="button"
+                class="visualization-navigation__reset"
+                data-reset-viewport
+              >
+                Restablecer vista
+              </button>
+
+            </div>
+
+          </section>
+
+        </main>
+
+      </section>
+        
+    </div>
+  </div>
+
+  <!-- =========================================================
+       03. SCRIPTS
+  ========================================================== -->
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.min.js"> </script>
+
+  <script src="data.js"> </script>
+  <script src="visualization.js"> </script>
+  <script src="app.js"> </script>
+
+</body>
+
+</html>
