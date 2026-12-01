@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Conoce el estudio Tramas Perceptuales, sus registros, variables y claves para interpretar la visualización de los recorridos portuarios.">
     <title>Acerca del proyecto · Tramas Perceptuales</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="about.css">
     <script src="data.js" defer></script>
@@ -13,6 +14,7 @@
   </head>
   <body class="about-page">
     <a class="about-skip" href="#contenido">Saltar al contenido</a>
+
     <header class="about-header">
       <div class="about-wrap about-header__inner">
         <a class="about-brand brand-title" href="index.html" aria-label="Tramas Perceptuales · Inicio">
@@ -36,12 +38,14 @@
             <circle class="brand-particle" cx="156" cy="16" r="4.2" fill="var(--actividad)" style="--delay:2060ms"/>
           </svg></span><span>Perceptuales</span>
         </a>
+
         <nav class="about-nav" aria-label="Secciones del proyecto">
           <a href="#estudio">Estudio</a>
           <a href="#lectura">Cómo leer</a>
           <a href="#hallazgos">Hallazgos</a>
           <a href="#datos">Datos</a>
         </nav>
+
         <div class="about-actions">
           <button class="about-theme" id="about-theme" type="button" aria-pressed="false" aria-label="Modo oscuro" title="Modo oscuro">
             <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
@@ -53,6 +57,7 @@
         </div>
       </div>
     </header>
+
     <main id="contenido" class="about-wrap">
       <section class="about-hero" aria-labelledby="about-title">
         <div class="about-hero__copy">
@@ -66,9 +71,11 @@
           <p class="about-lead">Tramas Perceptuales reúne registros de cómo se valoran distintos recorridos urbanos. La visualización permite reconocer preferencias y evitaciones, comparar jornadas y descubrir cómo conviven distintas dimensiones de la experiencia de caminar.</p>
           <a class="about-inline-link" href="#lectura">Aprende a leer la visualización <span aria-hidden="true">↓</span></a>
         </div>
+
         <figure class="about-board">
           <img src="assets/about-tablero.jpg" alt="Tablero de registro en terreno con compartimentos transparentes por calle y fichas pentagonales de cuatro colores, separados en preferencias y evitaciones.">
         </figure>
+
         <div class="about-metrics" aria-label="Alcance del estudio">
           <div><strong data-total="records">765</strong><span>Fichas</span></div>
           <div><strong data-total="streets">8</strong><span>Calles</span></div>
@@ -76,21 +83,27 @@
           <div><strong data-total="cities">2</strong><span>Ciudades portuarias</span></div>
         </div>
       </section>
+
       <section id="estudio" class="about-section" aria-labelledby="estudio-title">
         <div class="about-section__label"><span>01</span> El estudio</div>
         <div class="about-section__body about-section__body--study">
           <h2 id="estudio-title">Del territorio a las fichas.</h2>
+
           <div class="about-section__lead about-section__lead--study">
             <p class="about-intro">El estudio se centra en dos sectores portuarios: Barrio Puerto, en Valparaíso, y Monserrat, en Buenos Aires. No busca caracterizar ciudades completas, sino comprender los recorridos estudiados y las valoraciones registradas en ellos.</p>
             <p class="about-intro">Ambas campañas utilizaron un mismo sistema de registro. Esto permite contrastar las percepciones de los recorridos, considerando las diferencias en la cantidad de fichas y jornadas de observación de cada territorio.</p>
           </div>
+
           <div class="about-territories" id="territory-cards"></div>
+
           <noscript>
             <p>Valparaíso: 617 fichas en seis jornadas (27/10–15/11). Buenos Aires: 148 fichas en tres jornadas (19/11–21/11). Ambas campañas corresponden a 2026.</p>
           </noscript>
+
           <div class="about-method">
             <h3>¿Qué representa una ficha?</h3>
             <p>A partir de un dispositivo físico de registro, las personas podían elegir una calle, seleccionar fichas de colores asociadas a su percepción y depositarlas según su preferencia o evitación. Los conteos se organizaron por territorio, calle, jornada, variable y polaridad.</p>
+
             <div class="about-process" aria-label="Proceso de registro">
               <div><span>01</span><strong>Recorrer</strong><small>Experiencia del entorno</small></div>
               <div><span>02</span><strong>Valorar</strong><small>Elegir fichas y polaridad</small></div>
@@ -102,27 +115,34 @@
           </div>
         </div>
       </section>
+
       <section id="variables" class="about-section" aria-labelledby="variables-title">
         <div class="about-section__label"><span>02</span> Las variables</div>
         <div class="about-section__body">
           <h2 id="variables-title">Cuatro dimensiones del andar.</h2>
           <p class="about-intro">Cada color identifica una variable perceptual, que puede recibir valoraciones de preferencia (+) o evitación (−). El color no indica por sí mismo si la valoración es favorable o desfavorable.</p>
+
           <div class="about-variables" id="variable-cards"></div>
+
           <noscript><p>Azul: Seguridad. Naranja: Luminosidad. Verde: Transitabilidad. Rojo: Actividad urbana.</p></noscript>
         </div>
       </section>
+
       <section id="lectura" class="about-section" aria-labelledby="lectura-title">
         <div class="about-section__label"><span>03</span> Guía de lectura</div>
         <div class="about-section__body">
           <h2 id="lectura-title">Dos formas de mirar los mismos datos.</h2>
           <p class="about-intro">Relaciones muestra la distribución de las fichas; Síntesis perceptual facilita la comparación de sus proporciones entre jornadas. Ambos modos conservan la selección de territorio, recorrido y variables.</p>
+
           <div class="about-reading-grid">
             <article class="about-reading-card">
               <div class="about-reading-top"><span class="about-mode about-mode--relations">01 · Relaciones</span><span>Conteos</span></div>
+
               <figure class="about-diagram">
                 <svg viewBox="0 0 400 252" role="img" aria-labelledby="radial-title radial-desc">
                   <title id="radial-title">Esquema radial de Relaciones</title>
                   <desc id="radial-desc">Círculo neutro con fichas positivas hacia afuera y negativas hacia adentro. Tres jornadas ilustrativas muestran las trayectorias de seguridad (azul) y actividad urbana (rojo): positivas continuas y negativas punteadas.</desc>
+
                   <g fill="none" stroke="currentColor" stroke-opacity=".16">
                     <circle cx="200" cy="131" r="104"/>
                     <circle cx="200" cy="131" r="84"/>
@@ -131,6 +151,7 @@
                     <path d="M200 27V235M96 131H304M126.5 57.5L273.5 204.5M126.5 204.5L273.5 57.5" transform="rotate(22.5 200 131)"/>
                   </g>
                   <circle cx="200" cy="131" r="65" fill="none" stroke="currentColor" stroke-opacity=".75" stroke-width="1.5"/>
+
                   <g fill="none" stroke="var(--seguridad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M186.70 47.05 L190.85 46.58 L195.02 46.49 L199.17 46.74 L203.29 47.31 L207.34 48.18 L211.30 49.31 L215.16 50.67 L218.91 52.24 L222.54 53.98 L226.06 55.86 L229.46 57.85 L232.76 59.94 L235.97 62.08 L239.11 64.27 L242.20 66.48 L245.26 68.71 L248.35 70.90 L251.49 73.06 L254.69 75.23 L257.92 77.46 L261.17 79.78 L264.42 82.23 L267.63 84.84 L270.77 87.63 L273.79 90.62 L276.66 93.82 L279.33 97.23 L281.74 100.84 L283.85 104.66 L285.62 108.66 L286.98 112.81 L287.90 117.08"/>
                     <path d="M194.52 96.43 L196.21 96.07 L197.91 95.55 L199.65 94.89 L201.45 94.15 L203.33 93.36 L205.32 92.57 L207.40 91.81 L209.57 91.13 L211.83 90.58 L214.15 90.18 L216.52 89.98 L218.89 90.02 L221.24 90.32 L223.51 90.90 L225.65 91.78 L227.63 92.98 L229.40 94.45 L230.99 96.12 L232.39 97.97 L233.60 99.94 L234.61 102.02 L235.46 104.16 L236.13 106.34 L236.66 108.53 L237.07 110.72 L237.37 112.88 L237.59 115.00 L237.76 117.07 L237.91 119.09 L238.07 121.07 L238.26 123.00 L238.52 124.90" stroke-dasharray="3 4"/>
@@ -162,6 +183,7 @@
                   <circle cx="254.70" cy="125.25" r="1.65" fill="var(--seguridad)" opacity=".85"/>
                   <circle cx="277.55" cy="115.93" r="1.65" fill="var(--seguridad)" opacity=".85"/>
                   <circle cx="250.06" cy="121.27" r="1.65" fill="var(--seguridad)" opacity=".85"/>
+
                   <g fill="none" stroke="var(--actividad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M216.67 36.46 L221.29 37.39 L225.86 38.55 L230.36 39.93 L234.79 41.53 L239.14 43.34 L243.40 45.37 L247.55 47.60 L251.58 50.03 L255.49 52.66 L259.27 55.48 L262.90 58.48 L266.39 61.65 L269.71 64.99 L272.86 68.49 L275.84 72.14 L278.64 75.94 L281.00 80.02 L282.68 84.46 L283.72 89.14 L284.15 93.97 L284.03 98.85 L283.42 103.69 L282.39 108.44 L281.03 113.04 L279.43 117.44 L277.66 121.64 L275.84 125.61 L274.04 129.38 L272.37 132.97 L270.91 136.43 L269.74 139.79 L268.94 143.16"/>
                     <path d="M209.38 77.82 L211.98 78.31 L214.58 78.87 L217.17 79.51 L219.74 80.23 L222.30 81.06 L224.84 81.99 L227.35 83.03 L229.82 84.19 L232.24 85.48 L234.60 86.91 L236.89 88.47 L239.09 90.16 L241.19 92.00 L243.16 93.97 L245.00 96.08 L246.69 98.31 L248.16 100.68 L249.37 103.21 L250.32 105.84 L251.03 108.55 L251.50 111.29 L251.77 114.06 L251.84 116.81 L251.74 119.53 L251.51 122.21 L251.16 124.83 L250.73 127.40 L250.24 129.90 L249.72 132.36 L249.20 134.76 L248.70 137.14 L248.26 139.51" stroke-dasharray="3 4"/>
@@ -194,6 +216,7 @@
                   <circle cx="269.32" cy="140.74" r="1.65" fill="var(--actividad)" opacity=".85"/>
                   <circle cx="250.50" cy="138.10" r="1.65" fill="var(--actividad)" opacity=".85"/>
                   <circle cx="200" cy="131" r="23" fill="var(--surface)" stroke="currentColor" stroke-opacity=".18"/>
+
                   <g fill="currentColor" font-size="10" font-weight="600">
                     <text x="200" y="134" text-anchor="middle">Total</text>
                     <text x="15" y="62">+ Preferencia</text>
@@ -205,6 +228,7 @@
                     <text x="293" y="47">Jornada 2</text>
                     <text x="311" y="135">Jornada 3</text>
                   </g>
+
                   <g fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="1">
                     <path d="M86 71H135L153 55M86 158H143L176 146M314 189H282L246 177"/>
                   </g>
@@ -220,15 +244,18 @@
               <p><strong>La distancia al círculo neutro expresa cantidades.</strong> Cada sector corresponde a una jornada y cada punto del campo radial representa una ficha. Los sectores azules identifican Valparaíso y los verdes, Buenos Aires. Al activar una variable se conectan sus valores entre jornadas de un mismo territorio.</p>
               <a class="about-inline-link" href="index.html?modo=relaciones&amp;territorio=all&amp;recorrido=general&amp;variables=seguridad%2Cactividad&amp;escala=relativa">Explorar Relaciones <span aria-hidden="true">↗</span></a>
             </article>
+
             <article class="about-reading-card">
               <div class="about-reading-top">
                 <span class="about-mode about-mode--synthesis">02 · Síntesis perceptual</span>
                 <span>Proporciones</span>
               </div>
+
               <figure class="about-diagram">
                 <svg viewBox="0 0 400 252" role="img" aria-labelledby="linear-title linear-desc">
                   <title id="linear-title">Síntesis perceptual · Blanco, Valparaíso</title>
                   <desc id="linear-desc">Datos reales de las seis jornadas de Blanco. Luminosidad en naranja y transitabilidad en verde. Las líneas positivas son continuas y las negativas punteadas; los porcentajes se calculan sobre todas las fichas de cada jornada, en escala común.</desc>
+
                   <g fill="currentColor" font-size="10.5">
                     <text x="46" y="18" font-weight="600">Blanco · Valparaíso</text>
                     <text x="376" y="18" text-anchor="end">Escala común</text>
@@ -297,6 +324,7 @@
               <a class="about-inline-link" href="index.html?modo=sintesis&amp;territorio=valparaiso&amp;recorrido=blanco&amp;variables=luminosidad%2Ctransitabilidad&amp;escala=comun">Explorar Síntesis perceptual <span aria-hidden="true">↗</span></a>
             </article>
           </div>
+
           <div class="about-reading-key">
             <div>
               <svg viewBox="0 0 64 14" aria-hidden="true">
@@ -323,6 +351,7 @@
               <span>Clave adicional en filtros de visión</span>
             </div>
           </div>
+
           <div class="about-guide-grid">
             <div>
               <h3>Explorar una selección</h3>
@@ -343,29 +372,36 @@
           </div>
         </div>
       </section>
+
       <section id="hallazgos" class="about-section" aria-labelledby="hallazgos-title">
         <div class="about-section__label"><span>04</span> Hallazgos</div>
         <div class="about-section__body about-section__body--findings">
           <h2 id="hallazgos-title">La posibilidad de recorrer no equivale a la confianza.</h2>
+
           <div class="about-section__lead about-section__lead--findings">
             <p class="about-intro" id="general-insight">Caminar no equivale a sentirse seguro. En ambos sectores la transitabilidad tiende a ser favorable, mientras la seguridad se inclina a la evitación. <strong>El recorrido se entiende como una negociación entre condiciones de paso y percepciones del entorno.</strong></p>
             <p class="about-intro">Las conclusiones se apoyan en conteos y proporciones del conjunto de fichas observadas. La variación en <strong>puntos porcentuales (pp)</strong> expresa la diferencia entre porcentajes diarios; no equivale a un aumento de fichas ni a una relación causal entre variables.</p>
           </div>
+
           <div class="about-findings" id="finding-cards"></div>
+
           <noscript>
             <p>La seguridad se inclina hacia la evitación en ambas campañas; la transitabilidad, hacia la preferencia. La actividad urbana presenta balances opuestos entre los territorios.</p>
           </noscript>
+
           <aside class="about-note about-limit">
             <h3>Alcance de las conclusiones</h3>
             <p>Los resultados describen las valoraciones registradas en los sectores y jornadas estudiados. Las campañas tuvieron distinta duración y cantidad de fichas. Los datos no establecen relaciones causales, no representan a toda la población y no permiten afirmar que dos valoraciones correspondan a la misma persona. La ausencia de fichas no demuestra ausencia de esa percepción.</p>
           </aside>
         </div>
       </section>
+
       <section id="datos" class="about-section" aria-labelledby="datos-title">
         <div class="about-section__label"><span>05</span> Consulta de datos</div>
         <div class="about-section__body">
           <h2 id="datos-title">Los registros detrás de la visualización.</h2>
           <p class="about-intro">Consulta los conteos definitivos del levantamiento de 2026. La tabla utiliza la misma fuente de datos que el Index, sin redondear los conteos originales.</p>
+
           <div class="about-data-card">
             <div class="about-table-controls">
               <div>
@@ -387,9 +423,11 @@
               <button class="about-button about-button--secondary" id="download-data" type="button">Descargar registros CSV <span aria-hidden="true">↓</span></button>
             </div>
             <p id="table-context" class="about-table-context" aria-live="polite">Acumulado de ambos territorios · 765 fichas</p>
+
             <div class="about-table-scroll" tabindex="0" role="region" aria-label="Tabla de conteos perceptuales">
               <table id="data-table">
                 <caption class="visually-hidden">Conteos de fichas según la agrupación seleccionada</caption>
+
                 <thead>
                   <tr>
                     <th id="group-heading" scope="col">Variable</th>
@@ -398,6 +436,7 @@
                     <th scope="col">Total</th>
                   </tr>
                 </thead>
+
                 <tbody>
                   <tr>
                     <th scope="row">Seguridad</th>
@@ -405,18 +444,21 @@
                     <td>192</td>
                     <td>235</td>
                   </tr>
+
                   <tr>
                     <th scope="row">Luminosidad</th>
                     <td>65</td>
                     <td>51</td>
                     <td>116</td>
                   </tr>
+
                   <tr>
                     <th scope="row">Transitabilidad</th>
                     <td>135</td>
                     <td>91</td>
                     <td>226</td>
                   </tr>
+
                   <tr>
                     <th scope="row">Actividad urbana</th>
                     <td>133</td>
@@ -424,6 +466,7 @@
                     <td>188</td>
                   </tr>
                 </tbody>
+
                 <tfoot>
                   <tr>
                     <th scope="row">Total</th>
@@ -438,18 +481,21 @@
           </div>
         </div>
       </section>
+
       <section class="about-end" aria-labelledby="end-title">
         <div>
           <p class="about-kicker">Continúa la exploración</p>
           <h2 id="end-title">De la lectura a las relaciones.</h2>
           <p>Vuelve a la visualización para construir tus propias lecturas. La documentación de Casiopea reúne el desarrollo del proyecto y sus antecedentes.</p>
         </div>
+
         <div class="about-end__links">
           <a class="about-button about-button--primary" href="index.html?modo=relaciones&amp;territorio=all&amp;recorrido=general&amp;escala=relativa">Ir a la visualización <span aria-hidden="true">↗</span></a>
           <a class="about-button about-button--secondary" href="https://wiki.ead.pucv.cl/Visualizaci%C3%B3n_de_Datos_Interactiva_TDS_2026_-_Fabi%C3%A1n_Flores" target="_blank" rel="noopener noreferrer">Documentación en Casiopea <span aria-hidden="true">↗</span></a>
         </div>
       </section>
     </main>
+
     <footer class="about-footer">
       <div class="about-wrap">
         <div class="about-footer__identity">
@@ -457,6 +503,7 @@
           <a class="about-footer__workshop" href="https://wiki.ead.pucv.cl/Taller_de_Diseño_de_Servicios" target="_blank" rel="noopener noreferrer">Taller Diseño de Servicios · 2026</a>
           <a class="about-footer__school" href="https://www.ead.pucv.cl/" target="_blank" rel="noopener noreferrer">Escuela de Arquitectura y Diseño · PUCV</a>
         </div>
+
         <nav class="about-footer__links" aria-label="Documentación y recursos del proyecto">
           <br>
           <a class="about-footer__collect" href="https://flopimentelf.github.io/Tramas-de-elecci-n/" target="_blank" rel="noopener noreferrer">Web de recopilación de datos</a>

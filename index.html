@@ -4,20 +4,26 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-  content="Tramas Perceptuales: visualización interactiva de cómo seguridad, luminosidad, transitabilidad y actividad urbana participan en la elección o rechazo de recorridos urbanos.">
+    <meta name="description" content="Tramas Perceptuales: visualización interactiva de cómo seguridad, luminosidad, transitabilidad y actividad urbana participan en la elección o rechazo de recorridos urbanos.">
     <title>Tramas Perceptuales</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="stylesheet" href="style.css">
   </head>
+
   <body class="visualization-page">
     <div class="site-viewport" id="site-viewport">
       <div class="site-track">
+
         <!-- Escena continua: portada y exploración -->
         <section class="visualization-shell continuous-stage" id="exploracion" aria-label="Tramas Perceptuales">
+         
           <main class="visualization-ecosystem">
+            
             <section class="presentation" id="inicio" aria-labelledby="presentation-title">
+
               <p class="presentation__eyebrow"><a class="presentation__workshop" href="https://wiki.ead.pucv.cl/Taller_de_Diseño_de_Servicios_2026" target="_blank" rel="noopener noreferrer"><span class="presentation__workshop-name">Taller Diseño de Servicios</span> · <span>2026</span></a><a class="presentation__school" href="https://www.ead.pucv.cl/" target="_blank" rel="noopener noreferrer" aria-label="Escuela de Arquitectura y Diseño"><span>e<span class="school-bracket">[</span>ad<span class="school-bracket">]</span></span></a></p>
               <h1 class="presentation__title brand-title" id="presentation-title">
+
                 <span class="brand-first-line">Tramas<svg class="brand-particles" viewBox="0 0 170 34" aria-hidden="true" focusable="false">
                   <g class="brand-network">
                     <path class="brand-connection brand-connection--seguridad" d="M10 22 L28 16 L44 25"/>
@@ -37,34 +43,47 @@
                   <circle class="brand-particle" cx="136" cy="24" r="5.3" fill="var(--actividad)" style="--delay:1880ms"/>
                   <circle class="brand-particle" cx="156" cy="16" r="4.2" fill="var(--actividad)" style="--delay:2060ms"/>
                 </svg></span><span>Perceptuales</span>
+
               </h1>
               <p class="presentation__question">¿Cómo cambian las percepciones del entorno al recorrer zonas portuarias a lo largo del tiempo?</p>
+
               <div class="presentation__reading">
+
                 <p><strong>Una mirada al conjunto.</strong> Cada punto representa una ficha registrada en Barrio Puerto, Valparaíso, o en Monserrat, Buenos Aires. Las valoraciones positivas se proyectan hacia afuera; las negativas, hacia el centro.</p>
                 <a class="presentation__about" href="about.html">Acerca del proyecto <span aria-hidden="true">↗</span></a>
+
                 <div class="presentation__variables" aria-label="Variables perceptuales">
                   <span style="--dot:var(--seguridad)">Seguridad</span><span style="--dot:var(--luminosidad)">Luminosidad</span><span style="--dot:var(--transitabilidad)">Transitabilidad</span><span style="--dot:var(--actividad)">Actividad urbana</span>
                 </div>
+
                 <div class="presentation__meta" aria-label="Alcance del estudio">
+
                   <div><strong id="intro-fiche-count">765</strong><span>fichas</span></div>
                   <div><strong id="intro-street-count">8</strong><span>calles</span></div>
                   <div><strong>2</strong><span>ciudades portuarias</span></div>
+
                 </div>
               </div>
+
             </section>
+            
             <button class="presentation-scroll" type="button" data-enter-visualization aria-label="Explorar las relaciones; avanzar a la visualización">
               <span class="presentation-scroll__arrow" aria-hidden="true">↓</span><span><strong>Desplázate para explorar</strong><small>Del conjunto a sus relaciones</small></span>
             </button>
+
             <div class="transition-caption" aria-hidden="true">Del conjunto de fichas a la exploración perceptual</div>
 
             <!-- Barra lateral: navegación y filtros -->
             <aside class="viz-sidebar" id="viz-sidebar" inert aria-label="Controles y lecturas de la visualización">
+
               <!-- Navegación al inicio y plegado de la barra -->
               <header class="viz-sidebar__header">
+
                 <div class="viz-sidebar__header-row">
                   <nav class="viz-sidebar__nav" aria-label="Navegación principal">
                     <a class="viz-sidebar__home viz-sidebar__back" href="#inicio" data-return-home aria-label="Volver al inicio" title="Volver al inicio"><span class="viz-sidebar__back-arrow" aria-hidden="true">←</span></a>
                     <a class="viz-sidebar__brand" href="#inicio" data-return-home aria-label="Tramas Perceptuales · Volver al inicio">
+                      
                       <span class="brand-title"><span class="brand-first-line">Tramas<svg class="brand-particles" viewBox="0 0 170 34" aria-hidden="true" focusable="false">
                         <g class="brand-network">
                           <path class="brand-connection brand-connection--seguridad" d="M10 22 L28 16 L44 25"/>
@@ -84,17 +103,17 @@
                         <circle class="brand-particle" cx="136" cy="24" r="5.3" fill="var(--actividad)" style="--delay:1880ms"/>
                         <circle class="brand-particle" cx="156" cy="16" r="4.2" fill="var(--actividad)" style="--delay:2060ms"/>
                       </svg></span><span>Perceptuales</span></span>
+
                     </a>
                   </nav>
-                  <button type="button" class="viz-sidebar-toggle viz-sidebar-toggle--collapse" data-sidebar-toggle aria-controls="viz-sidebar"
-  aria-expanded="true" aria-label="Ocultar barra lateral" title="Ocultar barra lateral">
-                    <svg class="viz-sidebar-toggle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-  stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <button type="button" class="viz-sidebar-toggle viz-sidebar-toggle--collapse" data-sidebar-toggle aria-controls="viz-sidebar" aria-expanded="true" aria-label="Ocultar barra lateral" title="Ocultar barra lateral">
+                    <svg class="viz-sidebar-toggle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
                       <rect x="2.5" y="4" width="19" height="16" rx="3"/>
                       <path d="M8.5 4v16"/>
                     </svg>
                   </button>
                 </div>
+
               </header>
 
               <!-- PREGUNTA ORIENTADORA -->
@@ -102,22 +121,28 @@
                 <p class="viz-sidebar__eyebrow">Exploración perceptual</p>
                 <h2 class="viz-sidebar__title" id="visualization-title"> ¿Cómo cambian las percepciones al recorrer zonas portuarias entre jornadas y territorios? </h2>
               </div>
+
               <div class="viz-sidebar__scrollable">
                 <!-- FILTROS DE EXPLORACIÓN -->
                 <section class="viz-panel" aria-label="Filtros de exploración">
                   <div class="viz-panel__heading"><span>Filtros de exploración</span></div>
+
                   <div class="viz-panel__content">
                     <div class="visual-control">
                       <span class="visual-control__label" id="city-label">Territorio</span>
                       <div id="city-buttons" class="viz-choice-group viz-choice-group--city" role="group" aria-labelledby="city-label"></div>
                     </div>
+
                     <div class="visual-control" id="street-control" hidden>
                       <span class="visual-control__label" id="street-label">Recorrido</span>
                       <div id="street-buttons" class="viz-choice-group viz-choice-group--street" role="group" aria-labelledby="street-label">
                       </div>
                     </div>
+
                     <div class="visual-control">
+                      
                       <span class="visual-control__label" id="variable-label">Variables perceptuales</span>
+
                       <div class="viz-legend" role="group" aria-labelledby="variable-label">
                         <button type="button" class="viz-legend__item" data-variable="seguridad" aria-pressed="false">
                           <i class="viz-legend__dot viz-legend__dot--seguridad" aria-hidden="true"></i> Seguridad
@@ -132,28 +157,33 @@
                           <i class="viz-legend__dot viz-legend__dot--actividad" aria-hidden="true"></i> Actividad urbana
                         </button>
                       </div>
+
                     </div>
                   </div>
                 </section>
 
                 <!-- MODOS DE VISUALIZACIÓN -->
                 <section class="viz-panel viz-panel--modes" aria-label="Modo de visualización">
+
                   <div class="viz-panel__heading"><span>Modo de visualización</span></div>
                   <div class="radial-controls__views visualization-dock__modes" role="group" aria-label="Modo de lectura">
                     <button type="button" class="is-active radial-mode radial-mode--pulse" data-radial-view="pulse" aria-pressed="true">Relaciones</button>
                     <button type="button" class="radial-mode radial-mode--field" data-radial-view="field" aria-pressed="false">Síntesis perceptual</button>
                   </div>
+
                 </section>
+
                 <p class="viz-soft-hint" id="viz-soft-hint" aria-live="polite">Activa una o más variables para conectar sus trayectorias.</p>
               </div>
+
               <footer class="viz-sidebar__footer">
                 <a class="viz-sidebar__about" href="about.html"><span>Conoce más acerca del proyecto</span><span aria-hidden="true">↗</span></a>
               </footer>
+
             </aside>
-            <button type="button" class="viz-sidebar-toggle viz-sidebar-toggle--reveal" data-sidebar-toggle-show hidden aria-controls="viz-sidebar"
-  aria-expanded="false" aria-label="Mostrar barra lateral" title="Mostrar barra lateral">
-              <svg class="viz-sidebar-toggle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-  stroke-linejoin="round" aria-hidden="true" focusable="false">
+
+            <button type="button" class="viz-sidebar-toggle viz-sidebar-toggle--reveal" data-sidebar-toggle-show hidden aria-controls="viz-sidebar" aria-expanded="false" aria-label="Mostrar barra lateral" title="Mostrar barra lateral">
+              <svg class="viz-sidebar-toggle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
                 <rect x="2.5" y="4" width="19" height="16" rx="3"/>
                 <path d="M8.5 4v16"/>
               </svg>
@@ -163,15 +193,18 @@
             <!-- Lienzo interactivo y controles -->
             <section class="radial-visual" id="perceptual-scene" tabindex="0" aria-label="Visualización interactiva de percepciones urbanas">
               <canvas class="radial-visual__canvas" aria-hidden="true"></canvas>
+
               <header class="viz-context-header" hidden aria-label="Contexto de la visualización">
                 <h2 class="viz-context-header__title"></h2>
                 <p class="viz-context-header__subtitle"></p>
                 <p class="viz-context-scale"></p>
+
                 <div class="viz-context-header__filters" aria-live="polite"></div>
               </header>
 
               <!-- Controles flotantes -->
               <div class="viz-floating-controls" inert aria-label="Controles de navegación y accesibilidad">
+                
                 <!-- Zoom y posición del gráfico -->
                 <div class="viz-floating-btn-group" role="group" aria-label="Controles de zoom">
                   <button type="button" class="viz-floating-btn" data-zoom-in title="Acercar (+)" aria-label="Acercar vista" aria-keyshortcuts="+">
@@ -180,15 +213,13 @@
                   <button type="button" class="viz-floating-btn" data-zoom-out title="Alejar (−)" aria-label="Alejar vista" aria-keyshortcuts="-">
                     <span aria-hidden="true">−</span>
                   </button>
-                  <button type="button" class="viz-floating-btn viz-floating-btn--reset" data-reset-viewport title="Restablecer vista a escala base"
-  aria-label="Restablecer vista a escala base">
+                  <button type="button" class="viz-floating-btn viz-floating-btn--reset" data-reset-viewport title="Restablecer vista a escala base" aria-label="Restablecer vista a escala base">
                     <span aria-hidden="true">↺</span>
                   </button>
                 </div>
 
                 <!-- Botón Accesibilidad -->
-                <button type="button" class="viz-floating-btn viz-floating-btn--a11y" id="a11y-toggle-btn" data-a11y-toggle title="Menú de accesibilidad"
-  aria-label="Menú de accesibilidad" aria-expanded="false" aria-controls="a11y-panel">
+                <button type="button" class="viz-floating-btn viz-floating-btn--a11y" id="a11y-toggle-btn" data-a11y-toggle title="Menú de accesibilidad" aria-label="Menú de accesibilidad" aria-expanded="false" aria-controls="a11y-panel">
                   <img class="viz-a11y-icon-image" src="assets/pict.acces.svg" alt="" aria-hidden="true">
                 </button>
 
@@ -200,8 +231,7 @@
 
                 <!-- Compartir el estado de exploración, sin abrir otro panel -->
                 <div class="viz-share-control">
-                  <button type="button" class="viz-floating-btn viz-floating-btn--share" data-share-exploration title="Copiar enlace de esta exploración"
-  aria-label="Copiar enlace de esta exploración">
+                  <button type="button" class="viz-floating-btn viz-floating-btn--share" data-share-exploration title="Copiar enlace de esta exploración" aria-label="Copiar enlace de esta exploración">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
                       <path d="M10 13.5a4 4 0 0 0 5.7.1l4-4a4 4 0 0 0-5.7-5.7l-2.3 2.3"/>
                       <path d="M14 10.5a4 4 0 0 0-5.7-.1l-4 4a4 4 0 0 0 5.7 5.7l2.3-2.3"/>
@@ -217,6 +247,7 @@
                   <strong>Accesibilidad visual</strong>
                   <button type="button" class="a11y-panel__close" id="a11y-panel-close" aria-label="Cerrar panel de accesibilidad"> × </button>
                 </div>
+
                 <div class="a11y-panel__body">
                   <!-- Alto contraste -->
                   <label class="a11y-option">
@@ -255,6 +286,7 @@
               <!-- Tarjetas interactivas; el panel de síntesis se crea desde visualization.js -->
               <div class="radial-tooltip" role="status" aria-live="polite"></div>
             </section>
+            
           </main>
         </section>
 
